@@ -1,0 +1,32 @@
+🟢 Microsoft — Quick Sort (System Libraries)
+🧠 Idea
+
+Use quick sort for fast in-memory sorting in system-level operations
+
+📍 Where
+System libraries (internal implementations)
+Data processing tools
+🎯 Scenario
+
+👉 “Sort data efficiently inside applications”
+
+⚙️ How It Works
+Data is loaded in memory
+Quick sort is applied to organize elements
+Sorted data is used for further processing (search, filtering, display)
+💡 Example
+Data: [40, 10, 30, 20]
+
+After sorting:
+[10, 20, 30, 40]
+🧾 Pseudocode
+quickSort(arr, low, high):
+
+    if low < high:
+        pi = partition(arr, low, high)
+
+        quickSort(arr, low, pi - 1)
+        quickSort(arr, pi + 1, high)
+🎯 Key Insight
+
+👉 Quick sort provides fast average performance for sorting data in memory, making it suitable for system-level operations
