@@ -1,0 +1,34 @@
+🟢 Google — Quick Sort (Search Ranking)
+🧠 Idea
+
+Use quick sort to efficiently sort search results based on relevance score
+
+📍 Where
+Search result preprocessing
+Ranking pipelines
+🎯 Scenario
+
+👉 “Sort webpages by relevance score before showing results”
+
+⚙️ How It Works
+Each webpage is assigned a relevance score
+Results are stored in memory
+Quick sort is used to sort pages in descending order of score
+Top results are shown to the user
+💡 Example
+Pages:
+A → 95  
+B → 80  
+C → 90  
+
+After sorting:
+A (95), C (90), B (80)
+🧾 Pseudocode
+quickSort(pages, low, high)
+
+partition based on score
+
+sort left and right recursively
+🎯 Key Insight
+
+👉 Quick sort helps Google quickly organize large sets of results in memory before displaying top-ranked pages
